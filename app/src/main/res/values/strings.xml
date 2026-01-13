@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BackgroundTaskWithHandler</string>
+    <string name="start_task">Start Task</string>
+    <string name="ready_to_start">Ready to start task</string>
+    <string name="task_running">Task is progressing...</string>
+    <string name="task_completed">Task completed successfully!</string>
+    <string name="task_interrupted">Task was interrupted</string>
+</resources>
